@@ -11,9 +11,14 @@ panjang: sedang
 warna:
   - Pink soft
 jumlahKuku: 10
+ukuranTersedia:
+  - XS
+  - S
+  - M
+  - L
 tersedia: true
 unggulan: true
-urutan: 11
+urutan: 12
 ---
 
 Tampil cantik tanpa perlu buang waktu dan biaya mahal ke salon. Press-on nails kami dirancang khusus menggunakan gel berkualitastinggi yang tahan lama, reusable (bisa dipakai berulang kali), dan sangat praktis dipasang sendiri dalam kurun waktu kurang dari 10 menit.
