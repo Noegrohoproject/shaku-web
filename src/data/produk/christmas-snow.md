@@ -2,8 +2,8 @@
 nama: Christmas snow
 ringkasan: Desain tema natal
 foto:
-  - '@assets/produk/IMG_6649.jpeg'
   - '@assets/produk/IMG_6648.jpeg'
+  - '@assets/produk/IMG_6649.jpeg'
 harga: 85000
 hargaCoret: 130000
 bentuk: almond
