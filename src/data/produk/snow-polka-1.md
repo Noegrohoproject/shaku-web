@@ -1,5 +1,5 @@
 ---
-nama: Snow polka
+nama: Snow White polka
 ringkasan: Desain warna putih milky dengan sentuhan manik manik
 foto:
   - '@assets/produk/IMG_6639.jpeg'
